@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Turtle Club MC, a custom Minecraft SMP.">
+  <title>Turtle Club MC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">
+    🐢 TURTLE <span>CLUB</span>
+    <small>MINECRAFT</small>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#store">Store</a>
+    <a href="#support">Support</a>
+    <a href="#commands">Commands</a>
+    <a href="#guides">Guides</a>
+    <a href="#rules">Rules</a>
+  </nav>
+
+  <a href="#store" class="nav-button">Visit Store ↗</a>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="hero section" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">A NEW KIND OF SMP</span>
+
+    <h1>Welcome to<br>
+      <span>Turtle Club MC!</span>
+    </h1>
+
+    <p>
+      Explore a world packed with custom mining,
+      deepsea fishing, pets, skills and a player-driven
+      economy. Your next adventure starts here.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#about" class="button primary">Explore Server →</a>
+      <button class="button secondary" id="copyIp">Copy Server IP</button>
+    </div>
+
+    <div class="server-address">
+      <span class="status-dot"></span>
+      <span>Join us today</span>
+      <strong id="serverIp">[IP ADDRESS HERE]</strong>
+    </div>
+  </div>
+
+  <div class="hero-art">
+    <div class="art-card">
+      <div class="sun"></div>
+      <div class="turtle">🐢</div>
+      <div class="hills"></div>
+      <span>YOUR WORLD. YOUR ADVENTURE.</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVER INFO -->
+<section class="stats section">
+  <div><strong>Java + Bedrock</strong><small>Cross-platform</small></div>
+  <div><strong>1.21.11</strong><small>Minecraft Version</small></div>
+  <div><strong>SMP / Economy</strong><small>Game Mode</small></div>
+  <div><strong>North America</strong><small>Server Region</small></div>
+</section>
+
+<!-- ABOUT -->
+<section class="section content-section" id="about">
+  <div class="section-heading">
+    <span class="eyebrow">WELCOME TO THE CLUB</span>
+    <h2>A world with <span>more to discover.</span></h2>
+    <p>
+      Turtle Club MC is a custom SMP and economy server.
+      Build, explore, collect, trade and meet new people.
+      There's always something to work towards.
+    </p>
+  </div>
+
+  <div class="card-grid">
+    <article class="info-card">
+      <span class="card-icon">🌎</span>
+      <h3>Make It Your World</h3>
+      <p>Build your base, meet players and create your own story.</p>
+    </article>
+
+    <article class="info-card">
+      <span class="card-icon">🪙</span>
+      <h3>Player Economy</h3>
+      <p>Earn money, open player shops and trade through the auction house.</p>
+    </article>
+
+    <article class="info-card">
+      <span class="card-icon">🧭</span>
+      <h3>Always Something New</h3>
+      <p>Level up your skills, discover custom systems and unlock rewards.</p>
+    </article>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section content-section" id="features">
+  <div class="section-heading">
+    <span class="eyebrow">MADE TO EXPLORE</span>
+    <h2>Discover the <span>features.</span></h2>
+  </div>
+
+  <div class="feature-grid">
+    <article class="feature-card">
+      <span class="card-icon">⛏️</span>
+      <small>UNDERGROUND</small>
+      <h3>Deepcore Mining</h3>
+      <p>Dig into five custom ores, craft specialist gear and progress through a 15-node skill tree.</p>
+      <ul>
+        <li>Five custom ore types</li>
+        <li>Depth-based discoveries</li>
+        <li>Pickaxes, armour and utilities</li>
+      </ul>
+    </article>
+
+    <article class="feature-card">
+      <span class="card-icon">🎣</span>
+      <small>ON THE WATER</small>
+      <h3>Deepsea Fishing</h3>
+      <p>Discover 204 custom fish across different waters, times and weather conditions.</p>
+      <ul>
+        <li>204 custom fish</li>
+        <li>Fishing rods and armour</li>
+        <li>15-node skill tree</li>
+      </ul>
+    </article>
+
+    <article class="feature-card">
+      <span class="card-icon">🐾</span>
+      <small>YOUR COMPANIONS</small>
+      <h3>Pets</h3>
+      <p>Collect 32 floating companions, each with three unique abilities.</p>
+      <ul>
+        <li>32 unique pets</li>
+        <li>96 abilities</li>
+        <li>Six rarity tiers</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- STORE -->
+<section class="section store-section" id="store">
+  <div class="section-heading">
+    <span class="eyebrow">TURTLE CLUB MC STORE</span>
+    <h2>Pick your <span>next upgrade.</span></h2>
+    <p>Browse our ranks, scutes, cosmetics and keys.</p>
+  </div>
+
+  <div class="store-tabs">
+    <button class="active" data-category="all">All Items</button>
+    <button data-category="ranks">Ranks</button>
+    <button data-category="scutes">Scutes</button>
+    <button data-category="cosmetics">Cosmetics</button>
+    <button data-category="keys">Keys</button>
+  </div>
+
+  <div class="product-grid">
+    <article class="product" data-category="ranks">
+      <div class="product-image">🐢</div>
+      <span class="popular">POPULAR</span>
+      <h3>Turtle Master</h3>
+      <p>Our highest rank with the largest collection of perks.</p>
+      <div class="product-bottom">
+        <strong>Price soon</strong>
+        <a href="#" class="product-link">Details ↗</a>
+      </div>
+    </article>
+
+    <article class="product" data-category="ranks">
+      <div class="product-image">🛡️</div>
+      <h3>Guardian</h3>
+      <p>A strong collection of quality-of-life perks.</p>
+      <div class="product-bottom">
+        <strong>Price soon</strong>
+        <a href="#" class="product-link">Details ↗</a>
+      </div>
+    </article>
+
+    <article class="product" data-category="ranks">
+      <div class="product-image">🐬</div>
+      <h3>Dolphin</h3>
+      <p>Useful extras for your everyday adventures.</p>
+      <div class="product-bottom">
+        <strong>Price soon</strong>
+        <a href="#" class="product-link">Details ↗</a>
+      </div>
+    </article>
+
+    <article class="product" data-category="ranks">
+      <div class="product-image">🦑</div>
+      <h3>Squid</h3>
+      <p>Your first step into the Turtle Club ranks.</p>
+      <div class="product-bottom">
+        <strong>Price soon</strong>
+        <a href="#" class="product-link">Details ↗</a>
+      </div>
+    </article>
+
+    <article class="product" data-category="scutes">
+      <div class="product-image">🐚</div>
+      <h3>Scutes</h3>
+      <p>Special store currency and collectibles.</p>
+      <div class="product-bottom">
+        <strong>Coming soon</strong>
+        <a href="#support">Details ↗</a>
+      </div>
+    </article>
+
+    <article class="product" data-category="cosmetics">
+      <div class="product-image">✨</div>
+      <h3>Cosmetics</h3>
+      <p>Add personality to your appearance.</p>
+      <div class="product-bottom">
+        <strong>Coming soon</strong>
+        <a href="#support">Details ↗</a>
+      </div>
+    </article>
+
+    <article class="product" data-category="keys">
+      <div class="product-image">🗝️</div>
+      <h3>Seaweed Crate Key</h3>
+      <p>Unlock rewards from the Seaweed Crate.</p>
+      <div class="product-bottom">
+        <strong>Coming soon</strong>
+        <a href="#support">Details ↗</a>
+      </div>
+    </article>
+  </div>
+
+  <p class="store-note">
+    Store checkout will be available once our Tebex store is connected.
+  </p>
+</section>
+
+<!-- SUPPORT -->
+<section class="section content-section" id="support">
+  <div class="support-card">
+    <div>
+      <span class="eyebrow">HELP KEEP THE WORLD ONLINE</span>
+      <h2>Support the <span>server!</span></h2>
+      <p>
+        Your support helps cover the costs of keeping
+        Turtle Club MC running. Every contribution
+        helps the project grow.
+      </p>
+      <a href="https://www.gofundme.com/f/help-a-young-developers-minecraft-dream"
+         target="_blank" rel="noopener" class="button primary">
+        Support the Server ↗
+      </a>
+    </div>
+    <div class="support-art">🌊 🐢</div>
+  </div>
+</section>
+
+<!-- COMMANDS -->
+<section class="section content-section" id="commands">
+  <div class="section-heading">
+    <span class="eyebrow">QUICK REFERENCE</span>
+    <h2>Useful <span>commands.</span></h2>
+  </div>
+
+  <div class="command-grid">
+    <article class="command-card">
+      <h3>Deepcore Mining</h3>
+      <code>/mining</code><p>Open your mining menu.</p>
+      <code>/mining top</code><p>View the mining leaderboard.</p>
+      <code>/mining quiet</code><p>Toggle XP messages.</p>
+    </article>
+
+    <article class="command-card">
+      <h3>Deepsea Fishing</h3>
+      <code>/fishing</code><p>Open your fishing menu.</p>
+      <code>/fishing top</code><p>View the fishing leaderboard.</p>
+      <code>/fishing quiet</code><p>Toggle XP messages.</p>
+    </article>
+
+    <article class="command-card">
+      <h3>Pets</h3>
+      <code>/pets</code><p>Open the pet menu.</p>
+      <code>/pets follow</code><p>Make your pet follow you.</p>
+      <code>/pets info &lt;pet&gt;</code><p>View pet information.</p>
+    </article>
+  </div>
+</section>
+
+<!-- GUIDES -->
+<section class="section content-section" id="guides">
+  <div class="section-heading">
+    <span class="eyebrow">LEARN AS YOU PLAY</span>
+    <h2>Guides & <span>knowledge.</span></h2>
+  </div>
+
+  <input type="search" id="guideSearch" placeholder="Search guides..." class="search">
+
+  <div class="guide-grid">
+    <article class="guide-card" data-search="mining ores pickaxe">
+      <span>⛏️ MINING</span>
+      <h3>Deepcore Mining</h3>
+      <p>Learn about ores, mining depth, gear and skill points.</p>
+    </article>
+
+    <article class="guide-card" data-search="fishing fish rod weather">
+      <span>🎣 FISHING</span>
+      <h3>Deepsea Fishing</h3>
+      <p>Discover how fishing, weather and rod tiers work.</p>
+    </article>
+
+    <article class="guide-card" data-search="pets abilities rarity">
+      <span>🐾 PETS</span>
+      <h3>Meet Your Pets</h3>
+      <p>Learn how to collect and upgrade companions.</p>
+    </article>
+
+    <article class="guide-card" data-search="economy shops auction money">
+      <span>🪙 ECONOMY</span>
+      <h3>Economy Basics</h3>
+      <p>Discover player shops and the auction house.</p>
+    </article>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="section rules-section" id="rules">
+  <div class="section-heading">
+    <span class="eyebrow">PLAY FAIR. HAVE FUN.</span>
+    <h2>Community <span>rules.</span></h2>
+    <p>
+      Help keep Turtle Club MC welcoming and enjoyable
+      for everyone. Read the full server rules before playing.
+    </p>
+  </div>
+
+  <div class="rules-box">
+    <h3>Rules acknowledgement</h3>
+    <p>By continuing, you confirm that you have read and agree to follow the Turtle Club MC rules.</p>
+
+    <label>
+      <input type="checkbox" id="agreeRules">
+      I have read and agree to the server rules.
+    </label>
+
+    <button class="button primary" id="agreeButton" disabled>
+      I Agree
+    </button>
+
+    <p id="agreeMessage"></p>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="section content-section" id="news">
+  <div class="section-heading">
+    <span class="eyebrow">FROM THE TEAM</span>
+    <h2>Latest <span>updates.</span></h2>
+    <p>Server news and announcements will appear here.</p>
+  </div>
+
+  <div class="news-card">
+    <span>📣</span>
+    <div>
+      <h3>News is on its way!</h3>
+      <p>Announcements will be added here once the staff publishing system is connected.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <a href="#home" class="logo">🐢 TURTLE <span>CLUB</span></a>
+    <p>A custom SMP experience with more to discover.</p>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#store">Store</a>
+      <a href="#features">Features</a>
+      <a href="#rules">Rules</a>
+      <a href="#support">Support</a>
+    </div>
+  </div>
+  <div class="copyright">
+    Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+  </div>
+</footer>
+
+<div id="toast" class="toast"></div>
+
+</body>
+</html>
